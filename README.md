@@ -37,9 +37,32 @@
 
 | Screen | Screenshot |
 |--------|------------|
-| Patient Home (Identify Person button) | ![Patient Home](screenshots/patient_home.png) |
-| Camera screen (permission prompt) | ![Camera Screen](screenshots/camera_screen.png) |
-| Capture success alert | ![Success Alert](screenshots/capture_success.png) |
+
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-36-51-30_f73b71075b1de7323614b647fe394240" src="https://github.com/user-attachments/assets/a781527a-922b-454d-9bbd-8eb407e2e9b6" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-38-44-83_f73b71075b1de7323614b647fe394240" src="https://github.com/user-attachments/assets/da625e7f-4cf9-402b-8a15-8a662e5a4f26" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-38-56-45" src="https://github.com/user-attachments/assets/605c99a5-c7fd-49bd-8e57-7a0f10ad4fc4" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-39-18-38" src="https://github.com/user-attachments/assets/944de783-9480-4178-98ce-ea7f7f107d6f" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-39-23-00_f73b71075b1de7323614b647fe394240" src="https://github.com/user-attachments/assets/7b5618a9-5e41-4be0-afae-872bffaea23c" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-39-35-59" src="https://github.com/user-attachments/assets/e170b617-a77e-437d-94ed-86aba6ea1712"/> 
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-40-32-42_f73b71075b1de7323614b647fe394240" src="https://github.com/user-attachments/assets/7f54dda2-242f-4172-ac95-9b876a0df614" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-40-52-52" src="https://github.com/user-attachments/assets/c059b4ae-430e-45b5-9e45-8b9c5fd8519b" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-41-10-31_f73b71075b1de7323614b647fe394240" src="https://github.com/user-attachments/assets/3e284fa6-948d-442b-a8f6-b2198024d0f4" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-41-16-47_f73b71075b1de7323614b647fe394240" src="https://github.com/user-attachments/assets/17f575a2-a752-472f-aa0c-0bb025418519" />
+<img width="100" height="200" alt="Screenshot_2026-06-16-17-42-44-94_f73b71075b1de7323614b647fe394240" src="https://github.com/user-attachments/assets/018afae4-da9f-451b-9c16-4279c55d6add" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 ---
 
