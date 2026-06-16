@@ -1,6 +1,6 @@
 # MemoryPal 📱
 
-**MemoryPal** is an Expo-powered mobile app that helps caregivers and patients manage health information, medication reminders, AI chat assistance, and now includes a **camera‑based person identification** feature.
+**MemoryPal** is an React-native Expo-powered mobile app that helps caregivers and patients manage health information, medication reminders, AI chat assistance, and now includes a **camera‑based person identification** feature.
 
 ---
 
