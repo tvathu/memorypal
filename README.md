@@ -1,56 +1,82 @@
-# Welcome to your Expo app 👋
+# MemoryPal 📱
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**MemoryPal** is an Expo-powered mobile app that helps caregivers and patients manage health information, medication reminders, AI chat assistance, and now includes a **camera‑based person identification** feature.
 
-## Get started
+---
 
-1. Install dependencies
+## 🎯 What we added
 
+- **Identify Person button** on the Patient Home screen that opens a camera view (`/(patient)/camera`).
+- Camera screen requests permission via `expo-camera` and shows a simple capture button.
+- UI styling for the new button using the existing design system (brand colors, shadows, rounded corners).
+- Updated documentation (this README) with step‑by‑step setup instructions and placeholders for you to upload screenshots.
+
+---
+
+## 🚀 Getting started
+
+1. **Install dependencies**
    ```bash
    npm install
    ```
-
-2. Start the app
-
+2. **Install the camera module** (already added)
+   ```bash
+   npm install expo-camera --save-exact
+   ```
+3. **Run the app**
    ```bash
    npx expo start
    ```
+   - Choose a device/emulator or scan the QR code with Expo Go.
 
-In the output, you'll find options to open the app in a
+---
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 📸 Screenshots
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+*Upload screenshots of the following screens to the `screenshots/` folder in the repo and replace the placeholder images below.*
 
-## Get a fresh project
+| Screen | Screenshot |
+|--------|------------|
+| Patient Home (Identify Person button) | ![Patient Home](screenshots/patient_home.png) |
+| Camera screen (permission prompt) | ![Camera Screen](screenshots/camera_screen.png) |
+| Capture success alert | ![Success Alert](screenshots/capture_success.png) |
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
+## 📂 Project structure (relevant parts)
+
+```
+src/
+ ├─ app/
+ │   ├─ (patient)/
+ │   │   ├─ home.tsx          # Patient Home screen (new button added)
+ │   │   └─ camera.tsx        # New CameraScreen component
+ │   └─ (auth)/welcome.tsx    # Login / welcome screen
+ └─ components/…            # UI components used throughout the app
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+---
 
-### Other setup steps
+## 🛠️ Development notes
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+- The camera permission is requested on component mount using `Camera.useCameraPermissions()`.
+- If permission is denied, an alert informs the user.
+- The button style (`identifyButton`) matches the app’s brand and uses `Shadow.card` for a subtle elevation effect.
+- Make sure to run `expo start --clear` after installing new native modules to clear the Metro cache.
 
-## Learn more
+---
 
-To learn more about developing your project with Expo, look at the following resources:
+## 📦 Dependencies
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- `expo-camera` – provides camera access and permission hooks.
+- Existing UI libraries (`@expo/ui`, `react-native-safe-area-context`, etc.) are unchanged.
 
-## Join the community
+---
 
-Join our community of developers creating universal apps.
+## 📄 License
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+This project is licensed under the MIT License – see the `LICENSE` file for details.
+
+---
+
+*Feel free to open issues or submit pull requests for further improvements!*
