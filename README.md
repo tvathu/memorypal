@@ -33,7 +33,6 @@
 
 ## 📸 Screenshots
 
-*Upload screenshots of the following screens to the `screenshots/` folder in the repo and replace the placeholder images below.*
 
 | Screen | Screenshot |
 |--------|------------|
